@@ -1,0 +1,51 @@
+.square {
+  appearance: none;
+  border: 2px solid rgba(17, 24, 39, 0.18);
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 0 rgba(17, 24, 39, 0.10);
+  cursor: pointer;
+
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+  font-weight: 900;
+  font-size: 34px;
+  line-height: 1;
+
+  display: grid;
+  place-items: center;
+
+  transition: transform 120ms ease, box-shadow 120ms ease, border-color 120ms ease;
+  user-select: none;
+}
+
+.square:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 0 rgba(17, 24, 39, 0.12);
+  border-color: rgba(59, 130, 246, 0.45);
+}
+
+.square:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: 0 4px 0 rgba(17, 24, 39, 0.12);
+}
+
+.square:disabled {
+  cursor: default;
+  opacity: 0.95;
+}
+
+.square--X {
+  color: #3b82f6;
+  border-color: rgba(59, 130, 246, 0.55);
+}
+
+.square--O {
+  color: #06b6d4;
+  border-color: rgba(6, 182, 212, 0.55);
+}
+
+.square:focus-visible {
+  outline: 3px solid rgba(59, 130, 246, 0.35);
+  outline-offset: 2px;
+}
